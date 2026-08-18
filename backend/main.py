@@ -175,7 +175,7 @@ def get_ai_summary(ioc, ioc_type, vt_data, abuse_data, mb_data, risk, score) -> 
 
     try:
         response = groq_client.chat.completions.create(
-            model="llama-3.1-8b-instant",
+            model="openai/gpt-oss-120b",
             messages=[
                 {
                     "role": "system",
